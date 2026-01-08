@@ -4,6 +4,7 @@ public class Cliente {
     // Atributos
     String nombre;
     String telefono;
+    Sttring direccion;
 
     // Método para mostrar la información
     void mostrarInfo() {
